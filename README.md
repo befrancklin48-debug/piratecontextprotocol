@@ -96,7 +96,7 @@ The first page shows the available data and actions. Your server checks permissi
 To keep workspaces on your own machine, give a coding agent with terminal access this prompt.
 
 ```text
-Open https://pcp.cx/try and set up a PCP server on localhost.
+Open `http://127.0.0.1:8766/`. Create a workspace if you need one.
 Verify that it works and show me how to access it.
 ```
 
